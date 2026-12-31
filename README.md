@@ -1,2 +1,1 @@
-# SRMemorial_School_94PixelERP
-SRMemorial_School_94PixelERP
+#SR Memorial Publish School Code
